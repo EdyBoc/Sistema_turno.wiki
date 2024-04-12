@@ -8,25 +8,13 @@
 <body>
   <header>
     <h1>Sistema de Turnos</h1>
-    <nav>
-      <ul>
-        <li><a href="#">Inicio</a></li>
-        <li><a href="#">Acerca de</a></li>
-        <li><a href="#">Contacto</a></li>
-      </ul>
-    </nav>
   </header>
-  
   <section class="main-content">
-    <h2>Bienvenido a Mi Sitio</h2>
-    <textarea id="userText" rows="4" cols="50" placeholder="Escribe aquí tu texto..."></textarea>
-    <p id="displayText"></p>
+    <h2>Bienvenido </h2>
   </section>
 
   <footer>
     <p>Derechos de autor &copy; 2024 Mi Sitio. Todos los derechos reservados.</p>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
