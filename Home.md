@@ -1,5 +1,5 @@
 #Proyecto de Turnos
-##Integrantes
+#Integrantes
 
 | Nombre         | Rol            | Correo electrónico      |
 |----------------|----------------|-------------------------|
