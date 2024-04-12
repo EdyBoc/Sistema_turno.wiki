@@ -1,4 +1,3 @@
-#Proyecto de Turnos
 #Integrantes
 
 | Nombre         | Rol            | Correo electrónico      |
